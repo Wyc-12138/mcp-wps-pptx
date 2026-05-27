@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-wps-pptx"
+version = "0.1.0"
+description = "MCP Server for real-time WPS Presentation control via COM automation on Windows"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Wyc-12138"}]
+keywords = ["mcp", "wps", "ppt", "pptx", "presentation", "com", "automation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Office Suites",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "mcp>=1.0.0",
+    "pywin32>=305",
+]
+
+[project.urls]
+Homepage = "https://github.com/Wyc-12138/mcp-wps-pptx"
+Repository = "https://github.com/Wyc-12138/mcp-wps-pptx"
+
+[project.scripts]
+mcp-wps-pptx = "mcp_wps_pptx.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_wps_pptx"]
